@@ -10,9 +10,9 @@ Pure standard library only; no third-party imports.
 import os
 
 LINE = (
-    "Drop the parmesan rind from your fridge into the broth for five "
-    "minutes: it melts to salty silk, noodles turn glossy, and a scrap "
-    "you would bin tastes like a $16 ramen shop."
+    "Char the parmesan rind in a dry pan, then simmer it in the broth for "
+    "five minutes: it melts to smoky, salty silk, noodles turn glossy, "
+    "a fridge scrap tastes like a $16 ramen shop."
 )
 
 
